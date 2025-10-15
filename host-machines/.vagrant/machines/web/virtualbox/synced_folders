@@ -1,0 +1,1 @@
+{"rsync":{"/vagrant":{"type":"rsync","guestpath":"/vagrant","hostpath":"C:/Users/Favour/Desktop/DevOps/darey.io/Ansible/host-machines","disabled":false,"__vagrantfile":true,"owner":"vagrant","group":"vagrant"}}}
